@@ -1,5 +1,7 @@
 # razzo_article
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/razzo_article/).
+
 Branch  |[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)
 --------|-----------------------------------------------------------------------
 `master`|[![Build Status](https://travis-ci.org/richelbilderbeek/razzo_article.svg?branch=master)](https://travis-ci.org/richelbilderbeek/razzo_article)
